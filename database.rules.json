@@ -1,0 +1,12 @@
+
+{
+  "rules": {
+    "railway": {
+      "latest": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        ".validate": "newData.hasChildren(['distance', 'left_ir', 'right_ir', 'vibration', 'gps', 'motor_status', 'safety_stop'])"
+      }
+    }
+  }
+}

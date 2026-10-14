@@ -1,0 +1,65 @@
+
+.camera-card {
+  background: #111827;
+  color: white;
+  border: 1px solid #374151;
+  border-radius: 14px;
+  padding: 18px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.camera-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.camera-header h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.camera-status {
+  color: #fbbf24;
+  font-size: 12px;
+}
+
+.camera-screen {
+  background: #000;
+  width: 100%;
+  min-height: 240px;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.camera-screen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.camera-error {
+  text-align: center;
+  padding: 20px;
+  color: #fca5a5;
+}
+
+.camera-error button {
+  padding: 9px 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.camera-note {
+  color: #9ca3af;
+  font-size: 12px;
+  margin-bottom: 0;
+}
